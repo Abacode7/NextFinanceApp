@@ -1,6 +1,10 @@
 @import "tailwindcss";
 @plugin "@tailwindcss/forms";
 
+/* This redefines the 'dark' variant to trigger 
+  whenever a '.dark' class is present on the <html> tag.
+*/
+@variant dark (&:where(.dark, .dark *));
 
 body {
   @apply container mx-auto max-w-4xl bg-white text-black dark:bg-slate-950 dark:text-slate-100
