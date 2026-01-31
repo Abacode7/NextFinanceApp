@@ -27,7 +27,7 @@ export default function TransactionItem({
   const formattedAmount = useFormatCurrency(amount)
   return (<div className="w-full flex items-center">
     <div className="flex items-center mr-4 grow">
-      <IconComponent className={`${colors} mr-2 w-4 h-4 hidden sm:block`} />
+      <IconComponent className={`${colors} mr-2 w-4 h-4 sm:block`} />
       <span>{description}</span>
     </div>
 

@@ -2,7 +2,8 @@ import { useFormatCurrency } from "@/hooks/use-format-currency"
 
 export default function TransactionSummaryItem({date, amount}) {
   const formattedAmount = useFormatCurrency(amount)
-  return (<div className="flex text-gray-500 dark:text-gray-400 font-semibold">
+  return (
+  <div className="flex text-gray-500 dark:text-gray-400 font-semibold">
     <div className="grow">
       {date}
     </div>

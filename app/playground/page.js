@@ -6,6 +6,9 @@ import Select from "@/components/select"
 import Input from "@/components/input"
 import TransactionItem from "@/components/transaction-item"
 import TransactionSummaryItem from "@/components/transaction-summary-item"
+import Separator from "@/components/separator";
+import Skeleton from "@/components/skeleton";
+import TransactionListFallback from "../dashboard/components/transaction-list-fallback";
 
 export default function PlaygroundPage(){
     return (
@@ -90,6 +93,30 @@ export default function PlaygroundPage(){
                         <Label className="ml-2" htmlFor="terms">Accept terms</Label>
                     </div>
                 </div>
+            </div>
+
+            <div>
+                <h2 className="mb-4 text-lg font-mono">Loading Skeleton</h2>
+                <Separator />
+                <div className="space-y-8">
+                <div className="flex space-x-4">
+                    <Skeleton />
+                    <Skeleton />
+                    <Skeleton />
+                </div>
+
+                <div className="space-y-4">
+                    <Skeleton />
+                    <Skeleton />
+                    <Skeleton />
+                </div>
+                </div>
+            </div>
+
+            <div>
+                <h2 className="mb-4 text-lg font-mono">TransactionListFallback</h2>
+                <Separator></Separator>
+                <TransactionListFallback></TransactionListFallback>
             </div>
         </main>
     )
