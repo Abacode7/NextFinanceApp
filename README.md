@@ -20,6 +20,13 @@ You can start editing the page by modifying `app/page.js`. The page auto-updates
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
+To use the local json db server, run the command below and open [http://localhost:3001](http://localhost:3001)
+```bash
+npm run json-server
+# or for slow responses
+npm run json-server -- --delay=3000
+```
+
 ## Learn More
 
 To learn more about Next.js, take a look at the following resources:

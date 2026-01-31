@@ -1,8 +1,8 @@
 import DarkModeToggle from "./dark-mode-toggle";
 
-export default function PageHeader(){
+export default function PageHeader({className}){
     return (
-        <div className="flex justify-between items-center">
+        <div className={`${className} flex justify-between items-center`}>
             <div className="text-xl">
                 Finance App
             </div>
